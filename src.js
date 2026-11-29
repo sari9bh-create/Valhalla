@@ -1,4 +1,4 @@
-import './style.css';
+
 const $ = s => document.querySelector(s);
 const store = {get(k,d){try{return JSON.parse(localStorage.getItem('vh_'+k))??d}catch{return d}},set(k,v){localStorage.setItem('vh_'+k,JSON.stringify(v))}};
 let tab='home', modal=null, toastTimer, selectedGame='';
