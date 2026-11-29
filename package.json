@@ -1,0 +1,9 @@
+{
+  "name": "valhalla-social-games",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"start": "node server.mjs", "dev": "node server.mjs", "build": "node build.mjs", "android:add": "npx cap add android", "android:sync": "npx cap sync android"},
+  "devDependencies": {},
+  "optionalDependencies": {"@capacitor/android": "^7.4.3", "@capacitor/core": "^7.4.3", "@capacitor/cli": "^7.4.3"}
+}
